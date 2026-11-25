@@ -4,6 +4,7 @@
 - Lớp : 124251
 | Buổi | Nội dung | Thư mục | Trạng thái |
 |---|---|---|---|
+| 00 | Tổng quát và Phân tích giải thuật | Buoi00_TQvaPT | Đã nộp |
 | 01 | Đệ quy | Buoi01_DeQuy | Đã nộp |
 | 02 | Danh sách | Buoi02_DanhSach | Đã nộp |
 | 03 | Stack và Queue | Buoi03_Stack_Queue | Chưa nộp |
